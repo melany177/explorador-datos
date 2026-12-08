@@ -25,3 +25,4 @@ Datos de ciudades y cantones del Ecuador. Información recopilada de datos abier
 - Búsqueda por nombre en tiempo real
 -  Filtro por región (Costa, Sierra, Oriente)
 -  Gráfico de barras con Chart.js que se actualiza con los filtros
+<img width="1253" height="721" alt="image" src="https://github.com/user-attachments/assets/789a6fc9-d405-49e4-9fd6-4db7bc73f928" />
