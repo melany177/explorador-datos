@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+html lang="es">
+<head>
+    <meta charset="vieweport"
+    content="width=device-width,
+    initial-scale=1.0">
+    <litle>Explorador de Datos</litle>
+<link rel="stylesheet"
+href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> Explorador de Datos con JavaScript y DOM</h1>
+            <p>Actividad Practica 1-Programación Web pra Ciencia de Datos</p>
+        </header>
+        <section class="filters">
+            <h2>Filtros de búsqueda</h2>
+            <div class="filter-group">
+                <label for="searchNombre">Buscar por nombre:</label>
+                <input type="text"
+                id="searchNombre"
+                placeholder="Escribe un nombre...">
+            </div>
+            <div class="filter-group">
+                <label for="filterRegion">Filtrar por región:</label>
+                <select id="filterRegion">
+                   <option value="">Todas las regiones</option> 
+                   <option
+                   value="Costa">Costa</option>
+                   <option value="Sierra">Sierra</option>
+                   <option
+                   value="Oriente">Oriente</option>
+                </select>
+            </div>
+        </section>
+
+        <section
+        class="table-section">
+    <h2>Datos</h2>
+<div id="loading"
+class="loading">Cargando datos...</div>
+<div
+id="table-container"></div> </section>
+
+<section
+class="chart-section">
+<h2>Gráfico</h2>
+<div
+class="chart-wrapper">
+<canvas id="myChart"></canvas></div>
+</section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
