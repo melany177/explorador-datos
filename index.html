@@ -1,57 +1,45 @@
 <!DOCTYPE html>
-html lang="es">
+<html lang="es">
 <head>
-    <meta charset="vieweport"
-    content="width=device-width,
-    initial-scale=1.0">
-    <litle>Explorador de Datos</litle>
-<link rel="stylesheet"
-href="styles.css">
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Perros</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #fff5cc;
+        }
+        h1 {
+            color: #d47500;
+        }
+        .table thead {
+            background-color: #ff9800;
+            color: white;
+        }
+        .table tr:nth-child(even) {
+            background-color: #ffe0b2;
+        }
+    </style>
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1> Explorador de Datos con JavaScript y DOM</h1>
-            <p>Actividad Practica 1-Programación Web pra Ciencia de Datos</p>
-        </header>
-        <section class="filters">
-            <h2>Filtros de búsqueda</h2>
-            <div class="filter-group">
-                <label for="searchNombre">Buscar por nombre:</label>
-                <input type="text"
-                id="searchNombre"
-                placeholder="Escribe un nombre...">
-            </div>
-            <div class="filter-group">
-                <label for="filterRegion">Filtrar por región:</label>
-                <select id="filterRegion">
-                   <option value="">Todas las regiones</option> 
-                   <option
-                   value="Costa">Costa</option>
-                   <option value="Sierra">Sierra</option>
-                   <option
-                   value="Oriente">Oriente</option>
-                </select>
-            </div>
-        </section>
+<body class="container mt-5">
+    <h1 class="mb-4 text-center"> Lista de Perros </h1>
 
-        <section
-        class="table-section">
-    <h2>Datos</h2>
-<div id="loading"
-class="loading">Cargando datos...</div>
-<div
-id="table-container"></div> </section>
-
-<section
-class="chart-section">
-<h2>Gráfico</h2>
-<div
-class="chart-wrapper">
-<canvas id="myChart"></canvas></div>
-</section>
+    <div class="mb-4">
+        <input type="text" id="buscador" class="form-control" placeholder=" Buscar por raza...">
     </div>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Raza</th>
+                <th>Imagen</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpoTabla">
+        </tbody>
+    </table>
+
     <script src="app.js"></script>
 </body>
 </html>
